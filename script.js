@@ -1,59 +1,3 @@
-// let userScore = 0;
-// let compScore = 0;
-// let choices = document.querySelectorAll("choice");
-// let msg = document.querySelector("#msg");
-
-// const genCompChoice = () => {
-//     const options = ["rock", "paper", "scissors"];
-//     const randomIdx = Math.floor(Math.random() * 3);
-//     return options[randomIdx];
-// };
-
-// const drawGame = () => {
-//     msg.innerText = "Game is a Draw. Play Again.";
-//     msg.style.backgroundColor = "black";
-// }
-
-// const showGame = (userWin) => {
-//     if(userWin){
-//         msg.innerText = "You Won";
-//     }else{
-//         msg.innerText = "You Lost";
-//     }
-// }
-
-// const playGame = () => {
-//     compChoice = genCompChoice();
-
-//     if(userChoice === compChoice){
-//         drawGame();
-//     } else{
-//         let userWin = true;
-//         if(userChoice === "rock"){
-//             //paper, scissors
-//             userWin = compChoice === "paper" ? false : true;
-//         }else if(userChoice === "paper"){
-//             //rock, scissors
-//             userWin = compChoice === "scissors" ? false : true;
-//         }else {
-//             //rock, paper
-//             userWin = compChoice === "rock" ? false : true;
-//         }
-//     }
-
-//     showGame();
-// };
-
-
-
-// choices.forEach((choice) => {
-//     choice.addEventListener(("click"), () =>{
-//         const userChoice = choice.getAttribute("id");
-//         playGame(userChoice);
-//     });
-// });
-
-
 let userScore = 0;
 let compScore = 0;
 
@@ -116,4 +60,5 @@ choices.forEach((choice) => {
     const userChoice = choice.getAttribute("id");
     playGame(userChoice);
   });
+
 });
